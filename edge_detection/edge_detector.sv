@@ -5,11 +5,11 @@
 */
 
 module edge_detector (
-    input  logic clk,
-    input  logic resetn,
-    input  logic async_i,
-    output logic rise_o,
-    output logic fall_o
+  input  logic clk,
+  input  logic resetn,
+  input  logic async_i,
+  output logic rise_o,
+  output logic fall_o
 );
 
   logic sample_q;
