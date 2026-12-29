@@ -5,17 +5,17 @@
 */
 
 module edge_detector (
-  input  logic clk,
-  input  logic resetn,
-  input  logic async_i,
-  output logic rise_o,
-  output logic fall_o,
+    input  logic clk,
+    input  logic resetn,
+    input  logic async_i,
+    output logic rise_o,
+    output logic fall_o
 );
 
   logic sample_q;
 
   always_ff @(posedge clk or negedge resetn) begin : Sample
-    if(!resetn) begin
+    if (!resetn) begin
       sample_q <= 1'b0;
     end else begin
       sample_q <= async_i;
